@@ -25,3 +25,6 @@ _ReSharper*/
 # Sistema
 Thumbs.db
 .DS_Store
+
+# Usuario personal para pruebas locales (no se entrega)
+Database/MiUsuario.sql
