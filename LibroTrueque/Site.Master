@@ -1,0 +1,62 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="LibroTrueque.SiteMaster" %>
+
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>LibroTrueque</title>
+    <link runat="server" href="~/Content/site.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header class="cabecera">
+            <div class="contenedor cabecera-interior">
+                <a runat="server" href="~/Default.aspx" class="logo">📚 LibroTrueque</a>
+
+                <%-- Botón que solo se ve en pantallas pequeñas (lo maneja Scripts/site.js) --%>
+                <button type="button" id="menuBoton" class="menu-boton" aria-controls="menuPrincipal" aria-expanded="false">
+                    ☰<span class="sr-only"> Abrir menú</span>
+                </button>
+
+                <nav id="menuPrincipal" class="menu" aria-label="Menú principal">
+                    <a runat="server" href="~/Default.aspx">Inicio</a>
+
+                    <%-- Opciones para quien ya inició sesión --%>
+                    <asp:PlaceHolder ID="phMenuUsuario" runat="server">
+                        <a runat="server" href="~/Libros/MisLibros.aspx">Mis libros</a>
+                        <a runat="server" href="~/Libros/Necesito.aspx">Necesito</a>
+                        <a runat="server" href="~/Libros/Catalogo.aspx">Catálogo</a>
+                        <a runat="server" href="~/Intercambios/MisIntercambios.aspx">Mis intercambios</a>
+                        <span class="menu-usuario">Hola, <asp:Label ID="lblNombreUsuario" runat="server" /></span>
+                        <a runat="server" href="~/Account/Logout.aspx">Cerrar sesión</a>
+                    </asp:PlaceHolder>
+
+                    <%-- Opciones para visitantes --%>
+                    <asp:PlaceHolder ID="phMenuInvitado" runat="server">
+                        <a runat="server" href="~/Account/Login.aspx">Iniciar sesión</a>
+                        <a runat="server" href="~/Account/Registro.aspx">Registrarse</a>
+                    </asp:PlaceHolder>
+                </nav>
+            </div>
+        </header>
+
+        <main class="contenedor">
+            <%-- Mensajes de éxito, error o aviso que muestran las páginas --%>
+            <asp:Panel ID="pnlAlerta" runat="server" Visible="false" role="alert">
+                <asp:Label ID="lblAlerta" runat="server" />
+            </asp:Panel>
+
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </main>
+
+        <footer class="pie">
+            <div class="contenedor">
+                LibroTrueque · Intercambio de libros escolares entre padres · <%: DateTime.Now.Year %>
+            </div>
+        </footer>
+    </form>
+    <script src="<%: ResolveUrl("~/Scripts/site.js") %>"></script>
+</body>
+</html>

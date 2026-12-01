@@ -3,7 +3,7 @@
 - [x] Fase 0: Preparación y plan (solución, .gitignore, README, git)
 - [x] Fase 1: Base de datos + script `Database/LibroTrueque.sql`
 - [x] Fase 2: Capa de acceso a datos y modelos
-- [ ] Fase 3: Diseño base, MasterPage y CSS responsive
+- [x] Fase 3: Diseño base, MasterPage y CSS responsive
 - [ ] Fase 4: Registro e inicio de sesión
 - [ ] Fase 5: Mis libros disponibles (CRUD)
 - [ ] Fase 6: Libros que necesito

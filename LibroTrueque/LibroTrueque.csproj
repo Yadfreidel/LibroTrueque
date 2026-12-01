@@ -52,6 +52,11 @@
   </ItemGroup>
   <!-- Archivos de contenido (páginas, estilos, scripts) -->
   <ItemGroup>
+    <Content Include="Content\site.css" />
+    <Content Include="Default.aspx" />
+    <Content Include="Error.aspx" />
+    <Content Include="Scripts\site.js" />
+    <Content Include="Site.Master" />
     <Content Include="Web.config" />
   </ItemGroup>
   <!-- Código C# -->
@@ -61,11 +66,32 @@
     <Compile Include="Data\LibroDAL.cs" />
     <Compile Include="Data\NecesitadoDAL.cs" />
     <Compile Include="Data\UsuarioDAL.cs" />
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Error.aspx.cs">
+      <DependentUpon>Error.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Error.aspx.designer.cs">
+      <DependentUpon>Error.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Models\Intercambio.cs" />
     <Compile Include="Models\Libro.cs" />
     <Compile Include="Models\LibroNecesitado.cs" />
     <Compile Include="Models\Usuario.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Site.Master.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
     <Compile Include="Utilidades\PaginaProtegida.cs" />
     <Compile Include="Utilidades\Seguridad.cs" />
     <Compile Include="Utilidades\Validador.cs" />
