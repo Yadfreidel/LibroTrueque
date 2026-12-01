@@ -148,7 +148,7 @@ main.contenedor { padding-top: 20px; padding-bottom: 40px; min-height: 70vh; }
 .boton-exito:hover { background: #17633a; color: #fff; }
 .boton-peligro { background: #fff; color: var(--color-error); border-color: var(--color-error); }
 .boton-peligro:hover { background: var(--color-error-fondo); }
-.boton-pequeno { min-height: 38px; padding: 6px 12px; font-size: .92rem; }
+.boton-pequeno { min-height: 40px; padding: 6px 12px; font-size: .92rem; }
 .boton:disabled, .boton.aspNetDisabled { opacity: .5; cursor: not-allowed; }
 
 .acciones { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
