@@ -36,8 +36,8 @@ El código cumple todos los requisitos del enunciado y compila. La observación 
 
 | Estado (requisitos de la sección 3) | Cantidad |
 |---|---|
-| ✅ Cumple | 66 |
-| ⚠️ Parcial / pendiente | 3 (script sin ejecutar, Id de sesión no se regenera, nombre y matrícula por escribir) |
+| ✅ Cumple | 67 |
+| ⚠️ Parcial / pendiente | 2 (script sin ejecutar, Id de sesión no se regenera) |
 | ❌ Falta | 0 |
 
 Escenario de punta a punta (sección 5): 2 pasos **[EJECUTADO]** y 8 verificados solo **[LECTURA]**, porque necesitan la BD.
@@ -200,7 +200,7 @@ Pruebas **[EJECUTADO]** con POST directos (sin JavaScript) a `Registro.aspx`:
 |---|---|---|
 | `.zip` con la solución, el `.sql` y el README; sin `bin/obj/.vs/packages` | ✅ [EJECUTADO] | `LibroTrueque.zip` regenerado tras las correcciones (ver la sección 6) |
 | README con requisitos, BD, cadena de conexión, ejecución y usuarios de prueba | ✅ | `README.md`. Siguiendo los pasos mentalmente: unos 5–10 minutos con VS ya instalado. |
-| Fechas de entrega y presentación; nombre y matrícula | ⚠️ | Añadidos al README (`0d85bf0`). **El estudiante debe escribir su nombre y matrícula.** |
+| Fechas de entrega y presentación; nombre y matrícula | ✅ | Tabla "Datos de entrega" del README: Yadfreidel Victoria Lugo, 2023-4137 |
 
 ---
 
@@ -281,7 +281,7 @@ Están en la tabla de la sección 1 (commits `0cab3fc` y `0d85bf0`). Después se
 7. **Rechazar:** con `padre1`, rechaza la propuesta de Ana → no aparece ningún teléfono y "Inglés Básico 1" sigue en el catálogo.
 8. **Registro nuevo:** crea a Ana y a Beto y repite el escenario de la sección 5.
 9. **Celular:** en Edge/Chrome, F12 → modo dispositivo → 360 px. Recorre Mis libros, Catálogo y Mis intercambios.
-10. Escribe tu **nombre y matrícula** en el `README.md` y vuelve a generar el `.zip`.
+10. Si cambias algo después de estas pruebas, vuelve a generar el `.zip`.
 
 Si algo falla, cambia en `Web.config` `customErrors mode="On"` por `"Off"` para ver el error real (no olvides volverlo a `On`).
 

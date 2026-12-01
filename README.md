@@ -6,8 +6,8 @@ Proyecto final ISW-311/312 (UCE) · ASP.NET Web Forms (.NET Framework 4.8) · C#
 
 | Datos de entrega | |
 |---|---|
-| Estudiante | _(escribe tu nombre completo)_ |
-| Matrícula | _(escribe tu matrícula)_ |
+| Estudiante | Yadfreidel Victoria Lugo |
+| Matrícula | 2023-4137 |
 | Entrega | Martes 15 de diciembre de 2026, 11:59 p.m., por Moodle (`.zip` o enlace a GitHub) |
 | Presentación | Miércoles 16 de diciembre de 2026, en el aula |
 
