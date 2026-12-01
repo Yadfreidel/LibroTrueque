@@ -6,7 +6,7 @@
 - [x] Fase 3: Diseño base, MasterPage y CSS responsive
 - [x] Fase 4: Registro e inicio de sesión
 - [x] Fase 5: Mis libros disponibles (CRUD)
-- [ ] Fase 6: Libros que necesito
+- [x] Fase 6: Libros que necesito
 - [ ] Fase 7: Catálogo con búsqueda
 - [ ] Fase 8: Intercambios (proponer, aceptar, rechazar)
 - [ ] Fase 9: Pulido, validaciones y seguridad (`REVISION.md`)

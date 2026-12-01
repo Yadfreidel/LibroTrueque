@@ -60,6 +60,7 @@
     <Content Include="Error.aspx" />
     <Content Include="Libros\LibroForm.aspx" />
     <Content Include="Libros\MisLibros.aspx" />
+    <Content Include="Libros\Necesito.aspx" />
     <Content Include="Scripts\site.js" />
     <Content Include="Site.Master" />
     <Content Include="Web.config" />
@@ -119,6 +120,13 @@
     </Compile>
     <Compile Include="Libros\MisLibros.aspx.designer.cs">
       <DependentUpon>MisLibros.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Libros\Necesito.aspx.cs">
+      <DependentUpon>Necesito.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Libros\Necesito.aspx.designer.cs">
+      <DependentUpon>Necesito.aspx</DependentUpon>
     </Compile>
     <Compile Include="Models\Intercambio.cs" />
     <Compile Include="Models\Libro.cs" />
