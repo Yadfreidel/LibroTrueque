@@ -66,6 +66,7 @@
     <Content Include="Libros\Necesito.aspx" />
     <Content Include="Scripts\site.js" />
     <Content Include="Site.Master" />
+    <Content Include="Tools\GenerarHash.aspx" />
     <Content Include="Web.config" />
   </ItemGroup>
   <!-- Código C# -->
@@ -163,6 +164,13 @@
     </Compile>
     <Compile Include="Site.Master.designer.cs">
       <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Tools\GenerarHash.aspx.cs">
+      <DependentUpon>GenerarHash.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Tools\GenerarHash.aspx.designer.cs">
+      <DependentUpon>GenerarHash.aspx</DependentUpon>
     </Compile>
     <Compile Include="Utilidades\Formularios.cs" />
     <Compile Include="Utilidades\PaginaProtegida.cs" />

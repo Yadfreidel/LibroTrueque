@@ -262,7 +262,7 @@ main.contenedor { padding-top: 20px; padding-bottom: 40px; min-height: 70vh; }
 /* ---------- Tablas responsivas ----------
    En celular cada fila se convierte en una tarjeta y cada celda
    muestra su título gracias al atributo data-label. */
-.tabla-responsive { width: 100%; border-collapse: collapse; background: #fff; }
+.tabla-responsive { width: 100%; border-collapse: collapse; margin-bottom: 24px; }
 .tabla-responsive thead { display: none; }
 .tabla-responsive tr {
     display: block;
@@ -361,7 +361,17 @@ main.contenedor { padding-top: 20px; padding-bottom: 40px; min-height: 70vh; }
     .hero { padding: 40px 36px; }
     .hero h1 { font-size: 2.3rem; }
 
+    /* En tablet las filas de la tabla se ven como tarjetas en 2 columnas */
+    .tabla-responsive tbody { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .tabla-responsive tr { margin-bottom: 0; }
+}
+
+/* ==========================================================
+   Escritorio (992 px en adelante): menú horizontal y tabla normal
+   ========================================================== */
+@media (min-width: 992px) {
     /* La tabla vuelve a verse como tabla normal */
+    .tabla-responsive tbody { display: table-row-group; }
     .tabla-responsive thead { display: table-header-group; }
     .tabla-responsive tr { display: table-row; border: none; box-shadow: none; border-radius: 0; }
     .tabla-responsive th, .tabla-responsive td {
@@ -372,15 +382,12 @@ main.contenedor { padding-top: 20px; padding-bottom: 40px; min-height: 70vh; }
         vertical-align: middle;
     }
     .tabla-responsive th { background: #eaf1fc; color: var(--color-primario-oscuro); font-size: .92rem; }
+    .tabla-responsive td:last-child { border-bottom: 1px solid var(--color-borde); }
+    .tabla-responsive td { background: var(--color-superficie); }
     .tabla-responsive td::before { content: none; }
     .tabla-responsive td.celda-acciones { text-align: right; white-space: nowrap; }
     .tabla-responsive td.celda-acciones .boton { margin-left: 4px; }
-}
 
-/* ==========================================================
-   Escritorio (992 px en adelante): menú horizontal
-   ========================================================== */
-@media (min-width: 992px) {
     .menu-boton { display: none; }
     .menu {
         display: flex;
