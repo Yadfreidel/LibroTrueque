@@ -90,6 +90,7 @@ Rúbrica de presentación (7 pts): demostración 3 · explicar tu código 2 · p
 18. **¿Por qué el correo es UNIQUE si ya revisas en C#?** — Por si dos personas se registran con el mismo correo al mismo tiempo: la BD es la última barrera. Atrapo el error 2627/2601 y muestro un mensaje amigable.
 19. **¿Qué pasa si la BD está caída?** — Los botones tienen `try/catch` y muestran "No pudimos… intenta de nuevo". Cualquier otro error va a `Error.aspx` (`customErrors`), sin mostrar detalles técnicos.
 20. **¿Por qué `SCOPE_IDENTITY()`?** — Devuelve el Id que SQL Server acaba de generar en mi INSERT, dentro de mi mismo comando (no el de otra persona).
+21. **¿Qué pasa si escribo `<script>` en un campo?** — ASP.NET trae "validación de solicitudes": rechaza el envío antes de llegar a mi código y se muestra la página de error amigable. Y si algún texto con `<` llegara a la BD, igual se mostraría como texto gracias a `<%#: %>` y `HtmlEncode`.
 
 ---
 
@@ -146,6 +147,8 @@ Rúbrica de presentación (7 pts): demostración 3 · explicar tu código 2 · p
    `cmd.Parameters.Add("@Materia", SqlDbType.NVarChar, 60).Value = materia ?? "";`
 
 ### 7) Agregar el campo "Autor" a Libros
+> Probado: estos pasos se aplicaron en una copia del proyecto y compiló sin errores (ver `VERIFICACION.md`).
+> **Ojo:** al agregar `txtAutor` en el `.aspx`, **guarda el archivo** (`Ctrl+S`) antes de usarlo en el `.aspx.cs`: así Visual Studio agrega `txtAutor` al `LibroForm.aspx.designer.cs`. Si aun así sale "txtAutor no existe en el contexto actual", clic derecho sobre `LibroForm.aspx` → **Convertir en aplicación web**.
 1. **SQL** (Nueva consulta): `ALTER TABLE Libros ADD Autor NVARCHAR(100) NULL;` (y en el script, agrégalo al `CREATE TABLE`).
 2. `Models/Libro.cs`: `public string Autor { get; set; }`.
 3. `Data/LibroDAL.cs`:

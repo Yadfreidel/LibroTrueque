@@ -4,6 +4,13 @@ Página web donde los padres **intercambian libros escolares**. Cada padre se re
 
 Proyecto final ISW-311/312 (UCE) · ASP.NET Web Forms (.NET Framework 4.8) · C# · SQL Server · ADO.NET.
 
+| Datos de entrega | |
+|---|---|
+| Estudiante | _(escribe tu nombre completo)_ |
+| Matrícula | _(escribe tu matrícula)_ |
+| Entrega | Martes 15 de diciembre de 2026, 11:59 p.m., por Moodle (`.zip` o enlace a GitHub) |
+| Presentación | Miércoles 16 de diciembre de 2026, en el aula |
+
 ---
 
 ## Requisitos
@@ -28,7 +35,8 @@ Proyecto final ISW-311/312 (UCE) · ASP.NET Web Forms (.NET Framework 4.8) · C#
    ```
    - Con LocalDB no hay que cambiar nada.
    - Con SQL Express usa `Data Source=.\SQLEXPRESS`.
-4. **Ejecutar:** presiona **F5** (o `Ctrl+F5`). Se abre el navegador en la página de inicio.
+4. **Ejecutar:** presiona **`Ctrl+F5`** (Iniciar sin depurar). Se abre el navegador en la página de inicio.
+   - Si usas **F5**, Visual Studio puede avisar que la depuración no está habilitada (`debug="false"` en `Web.config`): elige **Aceptar** para que la active.
 
 > Si aparece la página "Algo salió mal", cambia en `Web.config` `customErrors mode="On"` por `mode="Off"` para ver el detalle del error (casi siempre es la cadena de conexión o que no se ejecutó el script SQL).
 
