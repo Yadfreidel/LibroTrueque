@@ -58,6 +58,7 @@
     <Content Include="Content\site.css" />
     <Content Include="Default.aspx" />
     <Content Include="Error.aspx" />
+    <Content Include="Libros\Catalogo.aspx" />
     <Content Include="Libros\LibroForm.aspx" />
     <Content Include="Libros\MisLibros.aspx" />
     <Content Include="Libros\Necesito.aspx" />
@@ -106,6 +107,13 @@
     </Compile>
     <Compile Include="Error.aspx.designer.cs">
       <DependentUpon>Error.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Libros\Catalogo.aspx.cs">
+      <DependentUpon>Catalogo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Libros\Catalogo.aspx.designer.cs">
+      <DependentUpon>Catalogo.aspx</DependentUpon>
     </Compile>
     <Compile Include="Libros\LibroForm.aspx.cs">
       <DependentUpon>LibroForm.aspx</DependentUpon>

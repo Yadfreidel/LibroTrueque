@@ -7,7 +7,7 @@
 - [x] Fase 4: Registro e inicio de sesión
 - [x] Fase 5: Mis libros disponibles (CRUD)
 - [x] Fase 6: Libros que necesito
-- [ ] Fase 7: Catálogo con búsqueda
+- [x] Fase 7: Catálogo con búsqueda
 - [ ] Fase 8: Intercambios (proponer, aceptar, rechazar)
 - [ ] Fase 9: Pulido, validaciones y seguridad (`REVISION.md`)
 - [ ] Fase 10: Documentación, entrega y guía de presentación
