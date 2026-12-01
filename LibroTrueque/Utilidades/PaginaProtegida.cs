@@ -32,5 +32,21 @@ namespace LibroTrueque.Utilidades
             Session["MensajeExito"] = mensaje;
             Response.Redirect(url, true);
         }
+
+        // Igual que el anterior, pero el mensaje se muestra como error (rojo).
+        protected void RedirigirConError(string url, string mensaje)
+        {
+            Session["MensajeError"] = mensaje;
+            Response.Redirect(url, true);
+        }
+
+        // Lee un número entero de la URL (?id=5). Devuelve 0 si no viene o no es un número.
+        protected int LeerEnteroDeUrl(string nombre)
+        {
+            int valor;
+            if (int.TryParse(Request.QueryString[nombre], out valor) && valor > 0)
+                return valor;
+            return 0;
+        }
     }
 }

@@ -58,6 +58,8 @@
     <Content Include="Content\site.css" />
     <Content Include="Default.aspx" />
     <Content Include="Error.aspx" />
+    <Content Include="Libros\LibroForm.aspx" />
+    <Content Include="Libros\MisLibros.aspx" />
     <Content Include="Scripts\site.js" />
     <Content Include="Site.Master" />
     <Content Include="Web.config" />
@@ -104,6 +106,20 @@
     <Compile Include="Error.aspx.designer.cs">
       <DependentUpon>Error.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Libros\LibroForm.aspx.cs">
+      <DependentUpon>LibroForm.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Libros\LibroForm.aspx.designer.cs">
+      <DependentUpon>LibroForm.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Libros\MisLibros.aspx.cs">
+      <DependentUpon>MisLibros.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Libros\MisLibros.aspx.designer.cs">
+      <DependentUpon>MisLibros.aspx</DependentUpon>
+    </Compile>
     <Compile Include="Models\Intercambio.cs" />
     <Compile Include="Models\Libro.cs" />
     <Compile Include="Models\LibroNecesitado.cs" />
@@ -116,6 +132,7 @@
     <Compile Include="Site.Master.designer.cs">
       <DependentUpon>Site.Master</DependentUpon>
     </Compile>
+    <Compile Include="Utilidades\Formularios.cs" />
     <Compile Include="Utilidades\PaginaProtegida.cs" />
     <Compile Include="Utilidades\Seguridad.cs" />
     <Compile Include="Utilidades\Validador.cs" />

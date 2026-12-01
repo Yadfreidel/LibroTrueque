@@ -21,11 +21,16 @@ namespace LibroTrueque
                 lblNombreUsuario.Text = Server.HtmlEncode((string)Session["Nombre"]);
             }
 
-            // Mensaje de éxito guardado antes de una redirección (se muestra una sola vez).
+            // Mensajes guardados antes de una redirección (se muestran una sola vez).
             if (Session["MensajeExito"] != null)
             {
                 MostrarExito((string)Session["MensajeExito"]);
                 Session.Remove("MensajeExito");
+            }
+            if (Session["MensajeError"] != null)
+            {
+                MostrarError((string)Session["MensajeError"]);
+                Session.Remove("MensajeError");
             }
         }
 
