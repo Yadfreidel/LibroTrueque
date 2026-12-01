@@ -10,7 +10,7 @@
 - [x] Fase 7: Catálogo con búsqueda
 - [x] Fase 8: Intercambios (proponer, aceptar, rechazar)
 - [x] Fase 9: Pulido, validaciones y seguridad (`REVISION.md`)
-- [ ] Fase 10: Documentación, entrega y guía de presentación
+- [x] Fase 10: Documentación, entrega y guía de presentación
 
 ## Decisiones técnicas
 
