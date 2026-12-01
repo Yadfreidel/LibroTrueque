@@ -8,7 +8,7 @@
 - [x] Fase 5: Mis libros disponibles (CRUD)
 - [x] Fase 6: Libros que necesito
 - [x] Fase 7: Catálogo con búsqueda
-- [ ] Fase 8: Intercambios (proponer, aceptar, rechazar)
+- [x] Fase 8: Intercambios (proponer, aceptar, rechazar)
 - [ ] Fase 9: Pulido, validaciones y seguridad (`REVISION.md`)
 - [ ] Fase 10: Documentación, entrega y guía de presentación
 

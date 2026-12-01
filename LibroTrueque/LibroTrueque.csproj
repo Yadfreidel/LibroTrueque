@@ -58,6 +58,8 @@
     <Content Include="Content\site.css" />
     <Content Include="Default.aspx" />
     <Content Include="Error.aspx" />
+    <Content Include="Intercambios\MisIntercambios.aspx" />
+    <Content Include="Intercambios\Proponer.aspx" />
     <Content Include="Libros\Catalogo.aspx" />
     <Content Include="Libros\LibroForm.aspx" />
     <Content Include="Libros\MisLibros.aspx" />
@@ -107,6 +109,20 @@
     </Compile>
     <Compile Include="Error.aspx.designer.cs">
       <DependentUpon>Error.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Intercambios\MisIntercambios.aspx.cs">
+      <DependentUpon>MisIntercambios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Intercambios\MisIntercambios.aspx.designer.cs">
+      <DependentUpon>MisIntercambios.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Intercambios\Proponer.aspx.cs">
+      <DependentUpon>Proponer.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Intercambios\Proponer.aspx.designer.cs">
+      <DependentUpon>Proponer.aspx</DependentUpon>
     </Compile>
     <Compile Include="Libros\Catalogo.aspx.cs">
       <DependentUpon>Catalogo.aspx</DependentUpon>
