@@ -1,7 +1,7 @@
 # PLAN – LibroTrueque
 
 - [x] Fase 0: Preparación y plan (solución, .gitignore, README, git)
-- [ ] Fase 1: Base de datos + script `Database/LibroTrueque.sql`
+- [x] Fase 1: Base de datos + script `Database/LibroTrueque.sql`
 - [ ] Fase 2: Capa de acceso a datos y modelos
 - [ ] Fase 3: Diseño base, MasterPage y CSS responsive
 - [ ] Fase 4: Registro e inicio de sesión
